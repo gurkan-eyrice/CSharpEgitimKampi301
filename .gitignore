@@ -1,0 +1,33 @@
+# Build results
+.vs/
+bin/
+obj/
+
+# Visual Studio folders
+*.user
+*.suo
+
+# User-specific files
+*.rsuser
+*.sln.docstates
+
+# Database files
+*.mdf
+*.ldf
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Configuration files (optional)
+appsettings.json
+appsettings.Development.json
+
+# Rider (JetBrains IDE) files
+.idea/
+
+# Recycle Bin of VS
+_ReSharper*/
